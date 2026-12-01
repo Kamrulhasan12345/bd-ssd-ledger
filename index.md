@@ -1,7 +1,7 @@
 # BD SSD Ledger
 
 SSD prices and hardware revisions across 12 Bangladeshi PC shops, scored for a PCIe Gen4 x4 M.2 slot (B650).
-Generated 2026-12-01T16:41:24+00:00 UTC. Newest prices read 2026-12-01 (Bangladesh date). Shops not read that day: ryans (last read 2026-11-30). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
+Generated 2026-12-01T16:55:13+00:00 UTC. Newest prices read 2026-12-01 (Bangladesh date). Shops not read that day: ryans (last read 2026-11-30). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
 
 Machine-readable: [data.json](data.json) (everything the page shows), [shortlist.csv](shortlist.csv) (model x capacity, scored), [listings.csv](listings.csv) (every product page read). Interactive page: [index.html](index.html).
 
@@ -97,16 +97,15 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 
 ## Biggest price rises
 
-| name                                                  | retailer   |   prev |   cur |   pct | url                                                                                  |
-|:------------------------------------------------------|:-----------|-------:|------:|------:|:-------------------------------------------------------------------------------------|
-| OSCOO ON1000 1TB Gen4 NVMe M.2 2282 SSD with Heatsink | pcbstore   |  17000 | 24000 |  41.2 | https://pcbstore.com.bd/product/oscoo-on1000-1tb-gen4-nvme-m2-2282-ssd-with-heatsink |
-| Colorful CN600 PRO 1TB M.2 NVMe SSD                   | startech   |  16999 | 18200 |   7.1 | https://www.startech.com.bd/colorful-cn600-pro-1tb-nvme-ssd                          |
-| AITC KINGSMAN KM600 ULTRA 512GB M.2 NVME PCIE SSD     | selltech   |  11000 | 11700 |   6.4 | https://www.selltech.com.bd/Kingsman-KM-600-Ultra-512GB-NVMe                         |
-| MSI SPATIUM M470 PRO 500GB PCIe Gen4x4 M.2 2280 SSD   | techland   |  13400 | 13899 |   3.7 | https://www.techlandbd.com/msi-spatium-m470-pro-500gb-pcie-gen4x4-m2-2280-ssd        |
-| Colorful CN600 PRO 256GB M.2 NVMe SSD                 | startech   |   5899 |  5999 |   1.7 | https://www.startech.com.bd/colorful-cn600-pro-256gb-nvme-ssd                        |
-| COLORFUL CN600 PRO 256GB M.2 PCI-E NVMe Internal SSD  | techland   |   5899 |  5999 |   1.7 | https://www.techlandbd.com/colorful-cn600-pro-256gb-m2-nvme-ssd                      |
+| name                                                 | retailer   |   prev |   cur |   pct | url                                                                           |
+|:-----------------------------------------------------|:-----------|-------:|------:|------:|:------------------------------------------------------------------------------|
+| Colorful CN600 PRO 1TB M.2 NVMe SSD                  | startech   |  16999 | 18200 |   7.1 | https://www.startech.com.bd/colorful-cn600-pro-1tb-nvme-ssd                   |
+| AITC KINGSMAN KM600 ULTRA 512GB M.2 NVME PCIE SSD    | selltech   |  11000 | 11700 |   6.4 | https://www.selltech.com.bd/Kingsman-KM-600-Ultra-512GB-NVMe                  |
+| MSI SPATIUM M470 PRO 500GB PCIe Gen4x4 M.2 2280 SSD  | techland   |  13400 | 13899 |   3.7 | https://www.techlandbd.com/msi-spatium-m470-pro-500gb-pcie-gen4x4-m2-2280-ssd |
+| Colorful CN600 PRO 256GB M.2 NVMe SSD                | startech   |   5899 |  5999 |   1.7 | https://www.startech.com.bd/colorful-cn600-pro-256gb-nvme-ssd                 |
+| COLORFUL CN600 PRO 256GB M.2 PCI-E NVMe Internal SSD | techland   |   5899 |  5999 |   1.7 | https://www.techlandbd.com/colorful-cn600-pro-256gb-m2-nvme-ssd               |
 
-## Back in stock (price change across a restock is not counted as a move)
+## Back in stock (sold-out prices are never compared)
 
 _none_
 
