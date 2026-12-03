@@ -1,7 +1,7 @@
 # BD SSD Ledger
 
 SSD prices and hardware revisions across 12 Bangladeshi PC shops, scored for a PCIe Gen4 x4 M.2 slot (B650).
-Generated 2026-12-02T23:43:13+00:00 UTC. Newest prices read 2026-12-03 (Bangladesh date). Shops not read that day: ryans (last read 2026-11-30). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
+Generated 2026-12-03T23:43:06+00:00 UTC. Newest prices read 2026-12-04 (Bangladesh date). Shops not read that day: ryans (last read 2026-11-30). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
 
 Machine-readable: [data.json](data.json) (everything the page shows), [shortlist.csv](shortlist.csv) (model x capacity, scored), [listings.csv](listings.csv) (every product page read). Interactive page: [index.html](index.html).
 
@@ -55,11 +55,11 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 | Netac NV5000               |    1 |              18700 | skyland   | https://www.skyland.com.bd/netac-nv5000-n-1tb-ssd                                                   |    18700 | TLC confirmed | Revision-dependent       | Phison E16 (PCIe 4.0 per TPU entry)                                                                                               | controller + DRAM    | C          |                3 |   0.675 |
 | WD Black SN770             |    1 |              22500 | ultratech | https://www.ultratech.com.bd/western-digital-black-sn770-1tb-m2-2280-pcie-gen-40-x4-nvme-gaming-ssd |    22500 | TLC confirmed | DRAM-less, HMB supported | WD 20-82-10081-A1 Polaris MP16+                                                                                                   | controller           | C          |                2 |   0.664 |
 
-## Best in stock: 2TB+ (top 15 of 38 in stock)
+## Best in stock: 2TB+ (top 15 of 37 in stock)
 
 | Model                    |   TB |   Best price (BDT) | Shop      | URL                                                                                  |   BDT/TB | NAND          | DRAM                     | Controller                                                   | Varies by revision   | Evidence   |   Shops in stock |   Score |
 |:-------------------------|-----:|-------------------:|:----------|:-------------------------------------------------------------------------------------|---------:|:--------------|:-------------------------|:-------------------------------------------------------------|:---------------------|:-----------|-----------------:|--------:|
-| WD Black SN7100          |    2 |              34900 | selltech  | https://www.selltech.com.bd/western-digital-sn7100-2tb-ssd                           |    17450 | TLC confirmed | DRAM-less, HMB supported | SanDisk/WD in-house (A101-000172-A1, 'Polaris 3'), 4-channel |                      | C          |                5 |   0.825 |
+| WD Black SN7100          |    2 |              34900 | selltech  | https://www.selltech.com.bd/western-digital-sn7100-2tb-ssd                           |    17450 | TLC confirmed | DRAM-less, HMB supported | SanDisk/WD in-house (A101-000172-A1, 'Polaris 3'), 4-channel |                      | C          |                6 |   0.825 |
 | Kingston KC3000          |    2 |              39500 | pchouse   | https://www.pchouse.com.bd/kingston-kc3000-2tb-nvme-ssd                              |    19750 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18 (8ch)                                      |                      | C          |                8 |   0.779 |
 | Samsung 990 EVO Plus     |    2 |              39999 | pchouse   | https://www.pchouse.com.bd/samsung-990-evo-plus-2tb-gen4-nvme-ssd                    |    20000 | TLC confirmed | DRAM-less, HMB supported | Samsung Piccolo, 4-channel, 5nm                              |                      | C          |                5 |   0.763 |
 | Kioxia Exceria Pro       |    2 |              35000 | potaka    | https://potakait.com/kioxia-exceria-pro-2tb-ssd                                      |    17500 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                2 |   0.757 |
@@ -68,55 +68,30 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 | Netac NV7000             |    2 |              38300 | skyland   | https://www.skyland.com.bd/netac-nv7000-2tb-ssd                                      |    19150 | TLC confirmed | Dedicated DRAM confirmed | InnoGrit IG5236                                              | controller           | C          |                3 |   0.721 |
 | Corsair MP600 Pro XT     |    2 |              48500 | ultratech | https://www.ultratech.com.bd/corsair-mp600-pro-xt-ssd                                |    24250 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                8 |   0.716 |
 | Samsung 990 Pro          |    2 |              48500 | ultratech | https://www.ultratech.com.bd/samsung-990-pro-2tb-ssd                                 |    24250 | TLC confirmed | Dedicated DRAM confirmed | Samsung Pascal (S4LV008), 8nm (one zh page says 7nm)         |                      | C          |                4 |   0.716 |
-| Zadak TWSG4S             |    2 |              30999 | bengal    | https://bengalpcbd.com/product/zadak-twsg4s-2tb/                                     |    15500 | TLC confirmed | Revision-dependent       | Phison PS5018-E18-41                                         | controller + DRAM    | B          |                1 |   0.71  |
 | Hiksemi Future / FutureX |    2 |              35700 | techland  | https://www.techlandbd.com/hiksemi-future-2tb-m2-ssd                                 |    17850 | TLC confirmed | DRAM-less, HMB supported | Maxio MAP1602A                                               |                      | A          |                1 |   0.695 |
 | Kingston KC3000          |    4 |              92500 | ultratech | https://www.ultratech.com.bd/kingston-kc3000-4tb-pcie-40-nvme-m2-ssd-with-dram-cache |    23125 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18 (8ch)                                      |                      | C          |                5 |   0.688 |
 | Samsung 980 Pro          |    2 |              46000 | ultratech | https://www.ultratech.com.bd/samsung-980-pro-2tb-pcie-40-m2-nvme-ssd                 |    23000 | TLC confirmed | Dedicated DRAM confirmed | Samsung Elpis (S4LV003)                                      |                      | C          |                1 |   0.661 |
 | Corsair MP600 Pro XT     |    4 |              95000 | skyland   | https://www.skyland.com.bd/corsair-mp600-pro-xt-4tb-ssd                              |    23750 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                3 |   0.659 |
 | XPG Gammix S70 Blade     |    4 |              96000 | ultratech | https://www.ultratech.com.bd/adata-xpg-gammix-s70-blade-4tb-pcie-gen4x4-nvme-ssd     |    24000 | TLC confirmed | Dedicated DRAM confirmed | InnoGrit IG5236                                              |                      | C          |                3 |   0.655 |
+| MSI Spatium M480 Pro     |    2 |              51900 | techland  | https://www.techlandbd.com/msi-spatium-m480-pro-2tb-hs-ssd                           |    25950 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18                                            |                      | C          |                2 |   0.651 |
 
-## Biggest price drops since 2026-12-02
+## Biggest price drops since 2026-12-03
 
-| name                                               | retailer   |   prev |   cur |   pct | url                                                                |
-|:---------------------------------------------------|:-----------|-------:|------:|------:|:-------------------------------------------------------------------|
-| Netac SA500 256GB 2.5-inch SATAIII SSD             | selltech   |   5450 |  4350 | -20.2 | https://www.selltech.com.bd/netac-sa500-256-gb-ssd                 |
-| Biostar M760 256GB Gen3x4 M.2 NVMe SSD             | selltech   |   7200 |  5990 | -16.8 | https://www.selltech.com.bd/biostar-m760-256gb-nvme-ssd            |
-| KingSpec NE-512GB NVME M.2 SSD                     | selltech   |  10500 |  8790 | -16.3 | https://www.selltech.com.bd/kingspec-ne-512gb-nvme-ssd             |
-| Netac N535S 120GB 2.5-inch SATAIII SSD             | selltech   |   3450 |  2950 | -14.5 | https://www.selltech.com.bd/netac-n535s-120gb-ssd                  |
-| Netac SA500 1TB 2.5-inch SATAIII SSD               | selltech   |  16200 | 13900 | -14.2 | https://www.selltech.com.bd/netac-sa500-1tb-ssd                    |
-| Netac SA500 512GB 2.5-inch SATAIII SSD             | selltech   |   8450 |  7400 | -12.4 | https://www.selltech.com.bd/netac-sa500-512-gb-ssd                 |
-| Netac SA500 480GB 2.5-inch SATAIII SSD             | selltech   |   7750 |  6800 | -12.3 | https://www.selltech.com.bd/netac-sa500-480gb-2-5-inch-sataiii-ssd |
-| Lexar NM790 1TB PCIe Gen4 NVMe SSD                 | selltech   |  27000 | 23900 | -11.5 | https://www.selltech.com.bd/lexar-nm790-1tb-ssd                    |
-| Netac N600S 1TB 2.5-inch SATA III SSD              | selltech   |  16800 | 14900 | -11.3 | https://www.selltech.com.bd/netac-n600s-1tb-ssd                    |
-| Western Digital SN7100 2TB NVMe PCIe Gen 4.0 SSD   | selltech   |  39000 | 34900 | -10.5 | https://www.selltech.com.bd/western-digital-sn7100-2tb-ssd         |
-| Corsair MP700 PRO 1TB PCIe Gen5 NVMe 2.0 M.2 SSD   | selltech   |  36500 | 33000 |  -9.6 | https://www.selltech.com.bd/corsair-mp700-pro-1tb-gen5-ssd         |
-| KingSpec NE 1TB NVME M.2 2280 PCIE SSD             | selltech   |  17500 | 15900 |  -9.1 | https://www.selltech.com.bd/kingspec-ne-1tb-ssd                    |
-| Netac N535S 480GB 2.5-inch SATAIII SSD             | selltech   |   7900 |  7200 |  -8.9 | https://www.selltech.com.bd/netac-n535s-480gb-ssd                  |
-| Netac N600S 512GB 2.5-inch SATAIII SSD             | selltech   |   8650 |  7900 |  -8.7 | https://www.selltech.com.bd/netac-n600s-512gb-2-5-inch-sataiii-ssd |
-| Netac NV3000 250GB M.2 2280 NVMe PCIe Gen 3 x4 SSD | selltech   |   6500 |  5950 |  -8.5 | https://www.selltech.com.bd/netac-nv3000-250gb-ssd                 |
+| name                                                            | retailer   |   prev |   cur |   pct | url                                                                     |
+|:----------------------------------------------------------------|:-----------|-------:|------:|------:|:------------------------------------------------------------------------|
+| Corsair MP600 Micro NVMe PCIe Gen4 x4 1TB M.2 2242 Internal SSD | techland   |  33800 | 32800 |  -3   | https://www.techlandbd.com/corsair-mp600-micro-1tb-m2-2242-internal-ssd |
+| Colorful CN600 512GB M.2 NVMe SSD                               | startech   |   9199 |  9099 |  -1.1 | https://www.startech.com.bd/colorful-cn600-512gb-nvme-ssd               |
+| Seagate Ultra Compact 2TB USB-C Portable SSD                    | techland   |  30400 | 30200 |  -0.7 | https://www.techlandbd.com/seagate-ultra-compact-2tb-portable-ssd       |
+| Western Digital BLACK SN7100 GEN 4 M.2 2280 NVMe 1TB SSD        | techland   |  21900 | 21899 |  -0   | https://www.techlandbd.com/western-digital-black-sn7100-1tb-ssd         |
 
 ## Biggest price rises
 
-| name                                                       | retailer   |   prev |   cur |   pct | url                                                                               |
-|:-----------------------------------------------------------|:-----------|-------:|------:|------:|:----------------------------------------------------------------------------------|
-| KingSpec P3 256GB 2.5'' SATA SSD                           | selltech   |   4050 |  5950 |  46.9 | https://www.selltech.com.bd/kingspec-p3-256gb-sata-ssd                            |
-| PNY CS1031 256GB M.2 NVMe Internal SSD                     | selltech   |   6500 |  8500 |  30.8 | https://www.selltech.com.bd/pny-cs1031-256gb-ssd                                  |
-| PNY CS1031 500GB M.2 NVMe Internal SSD                     | selltech   |   9800 | 12800 |  30.6 | https://www.selltech.com.bd/pny-cs1031-500gb-internal-ssd                         |
-| PNY CS2241 500GB M.2 2280 NVMe Gen 4x4 SSD                 | selltech   |  10400 | 13300 |  27.9 | https://www.selltech.com.bd/pny-cs2241-500gb-ssd                                  |
-| Netac N600S 128GB 2.5-inch SATAIII SSD                     | selltech   |   3200 |  3700 |  15.6 | https://www.selltech.com.bd/netac-n600s-128gb-2-5-inch-sataiii-ssd                |
-| KingSpec P3 512GB 2.5'' SATA SSD                           | selltech   |   7700 |  8700 |  13   | https://www.selltech.com.bd/kingspec-p3-512gb-sata-ssd                            |
-| Neo Forza NFS011SA356 256GB 2.5-inch Sata3 SSD             | selltech   |   5800 |  6400 |  10.3 | https://www.selltech.com.bd/neo-forza-nfs011sa356-256gb-ssd                       |
-| PNY CS900 250GB 3D NAND 2.5 INCH SATA III Internal SSD     | selltech   |   5800 |  6300 |   8.6 | https://www.selltech.com.bd/pny-cs900-256tb-3d-nand-25-inch-sata-iii-internal-ssd |
-| Colorful SL300 128GB 2.5'' SATA III SSD                    | pqs        |   3000 |  3200 |   6.7 | https://www.pqs.com.bd/colorful-sl300-128gb-2-5-inch-sata-ssd                     |
-| Samsung 1TB 990 EVO Plus PCIe 4.0 x4 NVMe 2.0 Internal SSD | techland   |  23900 | 23999 |   0.4 | https://www.techlandbd.com/samsung-1tb-990-evo-plus-m2-internal-ssd               |
+_none_
 
 ## Back in stock (sold-out prices are never compared)
 
-| name                                           | retailer   |   cur | url                                                            |
-|:-----------------------------------------------|:-----------|------:|:---------------------------------------------------------------|
-| TEAM MP44L 500GB Gen4 NVMe M.2 2280 SSD        | pcbstore   | 13500 | https://pcbstore.com.bd/product/team-mp44l-500gb-gen4-nvme-ssd |
-| Neo Forza NFS011SA31T 1TB 2.5-inch Sata3 SSD   | selltech   | 16300 | https://www.selltech.com.bd/neo-forza-nfs011sa31t-1tb-ssd      |
-| Neo Forza NFS011SA351 512GB 2.5-inch Sata3 SSD | selltech   | 11300 | https://www.selltech.com.bd/neo-forza-nfs011sa351-512gb-ssd    |
-| PNY CS900 500GB M.2 2280 SATA III Internal SSD | selltech   |  9700 | https://www.selltech.com.bd/pny-cs900-500gb-internal-ssd       |
+| name                                             | retailer   |   cur | url                                                             |
+|:-------------------------------------------------|:-----------|------:|:----------------------------------------------------------------|
+| Western Digital SN7100 2TB NVMe PCIe Gen 4.0 SSD | techland   | 35499 | https://www.techlandbd.com/western-digital-sn7100-2tb-gen-4-ssd |
 
 Left out here, kept in shortlist.csv: rows under 60% of the model's in-stock median (suspicious_low), out-of-stock rows, and rows with too little hardware evidence (thin_evidence).
