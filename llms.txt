@@ -2,9 +2,9 @@
 
 > Daily-crawled SSD prices, stock and hardware revisions (controller, NAND, DRAM) from 12 Bangladeshi PC shops, scored for a PCIe Gen4 x4 M.2 build. Prices in BDT. Crawl starts daily at 03:00 Bangladesh time (UTC+6); publishing takes a few hours.
 
-Built 2026-12-03T23:43:06+00:00. Newest prices read 2026-12-04 (Bangladesh date). Shops not read that day: ryans (last read 2026-11-30). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock.
+Built 2026-12-04T23:46:18+00:00. Newest prices read 2026-12-05 (Bangladesh date). Shops not read that day: ryans (last read 2026-11-30). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock.
 
-The interactive page renders from JavaScript; read the files below instead. Start with index.md (~23 KB); shortlist.csv is ~226 KB and data.json ~10,010 KB.
+The interactive page renders from JavaScript; read the files below instead. Start with index.md (~24 KB); shortlist.csv is ~226 KB and data.json ~10,121 KB.
 
 ## Data
 - [Summary in Markdown](https://kamrulhasan12345.github.io/bd-ssd-ledger/index.md): best in-stock drives per capacity, price moves

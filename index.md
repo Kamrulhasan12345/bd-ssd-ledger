@@ -1,7 +1,7 @@
 # BD SSD Ledger
 
 SSD prices and hardware revisions across 12 Bangladeshi PC shops, scored for a PCIe Gen4 x4 M.2 slot (B650).
-Generated 2026-12-03T23:43:06+00:00 UTC. Newest prices read 2026-12-04 (Bangladesh date). Shops not read that day: ryans (last read 2026-11-30). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
+Generated 2026-12-04T23:46:18+00:00 UTC. Newest prices read 2026-12-05 (Bangladesh date). Shops not read that day: ryans (last read 2026-11-30). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
 
 Machine-readable: [data.json](data.json) (everything the page shows), [shortlist.csv](shortlist.csv) (model x capacity, scored), [listings.csv](listings.csv) (every product page read). Interactive page: [index.html](index.html).
 
@@ -39,8 +39,8 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 
 | Model                      |   TB |   Best price (BDT) | Shop      | URL                                                                                                 |   BDT/TB | NAND          | DRAM                     | Controller                                                                                                                        | Varies by revision   | Evidence   |   Shops in stock |   Score |
 |:---------------------------|-----:|-------------------:|:----------|:----------------------------------------------------------------------------------------------------|---------:|:--------------|:-------------------------|:----------------------------------------------------------------------------------------------------------------------------------|:---------------------|:-----------|-----------------:|--------:|
-| WD Black SN7100            |    1 |              20999 | bengal    | https://bengalpcbd.com/product/wd-black-sn7100-1tb/                                                 |    20999 | TLC confirmed | DRAM-less, HMB supported | SanDisk/WD in-house (A101-000172-A1, 'Polaris 3'), 4-channel                                                                      |                      | C          |                6 |   0.809 |
-| Colorful CN700 / CN700 Pro |    1 |              19999 | pchouse   | https://www.pchouse.com.bd/colorful-cn700-pro-1tb-m.2-nvme-ssd                                      |    19999 | TLC confirmed | DRAM-less, HMB supported | MaxioTech MAP1602A Falcon Lite                                                                                                    |                      | B          |                4 |   0.803 |
+| WD Black SN7100            |    1 |              19999 | techland  | https://www.techlandbd.com/western-digital-black-sn7100-1tb-ssd                                     |    19999 | TLC confirmed | DRAM-less, HMB supported | SanDisk/WD in-house (A101-000172-A1, 'Polaris 3'), 4-channel                                                                      |                      | C          |                6 |   0.814 |
+| Colorful CN700 / CN700 Pro |    1 |              19999 | pchouse   | https://www.pchouse.com.bd/colorful-cn700-pro-1tb-m.2-nvme-ssd                                      |    19999 | TLC confirmed | DRAM-less, HMB supported | MaxioTech MAP1602A Falcon Lite                                                                                                    |                      | B          |                4 |   0.802 |
 | Samsung 990 EVO Plus       |    1 |              23999 | techland  | https://www.techlandbd.com/samsung-1tb-990-evo-plus-m2-internal-ssd                                 |    23999 | TLC confirmed | DRAM-less, HMB supported | Samsung Piccolo, 4-channel, 5nm                                                                                                   |                      | C          |                4 |   0.734 |
 | KingSpec XG7000            |    1 |              17999 | techland  | https://www.techlandbd.com/kingspec-xg7000-1tb-gen4-nvme-ssd                                        |    17999 | TLC confirmed | DRAM-less, HMB supported | Maxio (maker, model unnamed); MAP1602A per TPU DB (1TB); IG5236 claim (some 4TB, community); SM2259XT per pchardware (unverified) | controller           | C          |                4 |   0.721 |
 | Corsair MP600 Pro XT       |    1 |              27500 | ultratech | https://www.ultratech.com.bd/corsair-mp600-pro-xt-1tb-m2-nvme-pcie-gen-4-x4-ssd                     |    27500 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                                                                                              |                      | C          |                7 |   0.696 |
@@ -75,23 +75,26 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 | XPG Gammix S70 Blade     |    4 |              96000 | ultratech | https://www.ultratech.com.bd/adata-xpg-gammix-s70-blade-4tb-pcie-gen4x4-nvme-ssd     |    24000 | TLC confirmed | Dedicated DRAM confirmed | InnoGrit IG5236                                              |                      | C          |                3 |   0.655 |
 | MSI Spatium M480 Pro     |    2 |              51900 | techland  | https://www.techlandbd.com/msi-spatium-m480-pro-2tb-hs-ssd                           |    25950 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18                                            |                      | C          |                2 |   0.651 |
 
-## Biggest price drops since 2026-12-03
+## Biggest price drops since 2026-12-04
 
-| name                                                            | retailer   |   prev |   cur |   pct | url                                                                     |
-|:----------------------------------------------------------------|:-----------|-------:|------:|------:|:------------------------------------------------------------------------|
-| Corsair MP600 Micro NVMe PCIe Gen4 x4 1TB M.2 2242 Internal SSD | techland   |  33800 | 32800 |  -3   | https://www.techlandbd.com/corsair-mp600-micro-1tb-m2-2242-internal-ssd |
-| Colorful CN600 512GB M.2 NVMe SSD                               | startech   |   9199 |  9099 |  -1.1 | https://www.startech.com.bd/colorful-cn600-512gb-nvme-ssd               |
-| Seagate Ultra Compact 2TB USB-C Portable SSD                    | techland   |  30400 | 30200 |  -0.7 | https://www.techlandbd.com/seagate-ultra-compact-2tb-portable-ssd       |
-| Western Digital BLACK SN7100 GEN 4 M.2 2280 NVMe 1TB SSD        | techland   |  21900 | 21899 |  -0   | https://www.techlandbd.com/western-digital-black-sn7100-1tb-ssd         |
+| name                                                     | retailer   |   prev |   cur |   pct | url                                                             |
+|:---------------------------------------------------------|:-----------|-------:|------:|------:|:----------------------------------------------------------------|
+| MSI SPATIUM S270 480GB SATA 2.5 INCH SSD                 | techland   |   9900 |  8900 | -10.1 | https://www.techlandbd.com/msi-spatium-s270-480gb-ssd           |
+| Western Digital BLACK SN7100 GEN 4 M.2 2280 NVMe 1TB SSD | techland   |  21899 | 19999 |  -8.7 | https://www.techlandbd.com/western-digital-black-sn7100-1tb-ssd |
+| Apacer AS350X 4TB 2.5 Inch SATA III SSD                  | techland   |  60899 | 59000 |  -3.1 | https://www.techlandbd.com/apacer-as350x-4tb-ssd                |
+| Samsung 9100 Pro 1TB PCIe 5.0 M.2 NVMe SSD Black         | techland   |  34000 | 33999 |  -0   | https://www.techlandbd.com/samsung-9100-pro-ssd                 |
 
 ## Biggest price rises
 
-_none_
+| name                                              | retailer   |   prev |   cur |   pct | url                                        |
+|:--------------------------------------------------|:-----------|-------:|------:|------:|:-------------------------------------------|
+| KingSpec P3 Series 256GB 2.5&#039;&#039; SATA SSD | potaka     |   4400 |  4500 |   2.3 | https://potakait.com/kingspec-p3-256gb-ssd |
 
 ## Back in stock (sold-out prices are never compared)
 
-| name                                             | retailer   |   cur | url                                                             |
-|:-------------------------------------------------|:-----------|------:|:----------------------------------------------------------------|
-| Western Digital SN7100 2TB NVMe PCIe Gen 4.0 SSD | techland   | 35499 | https://www.techlandbd.com/western-digital-sn7100-2tb-gen-4-ssd |
+| name                                                      | retailer   |   cur | url                                                                  |
+|:----------------------------------------------------------|:-----------|------:|:---------------------------------------------------------------------|
+| NEO FORZA NFP495PCI50 500GB M.2 2280 NVMe PCIe GEN3X4 SSD | selltech   | 10500 | https://www.selltech.com.bd/neo-forza-nfp495pci50-ssd                |
+| KingSpec ONE BOOM PCIe 4.0 X400 512GB Gen4 NVMe SSD       | selltech   | 11000 | https://www.selltech.com.bd/kingspec-one-boom-pcie-40-x400-512gb-ssd |
 
 Left out here, kept in shortlist.csv: rows under 60% of the model's in-stock median (suspicious_low), out-of-stock rows, and rows with too little hardware evidence (thin_evidence).
