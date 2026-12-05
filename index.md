@@ -1,7 +1,7 @@
 # BD SSD Ledger
 
 SSD prices and hardware revisions across 12 Bangladeshi PC shops, scored for a PCIe Gen4 x4 M.2 slot (B650).
-Generated 2026-12-04T23:46:18+00:00 UTC. Newest prices read 2026-12-05 (Bangladesh date). Shops not read that day: ryans (last read 2026-11-30). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
+Generated 2026-12-05T23:47:53+00:00 UTC. Newest prices read 2026-12-06 (Bangladesh date). Shops not read that day: ryans (last read 2026-11-30). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
 
 Machine-readable: [data.json](data.json) (everything the page shows), [shortlist.csv](shortlist.csv) (model x capacity, scored), [listings.csv](listings.csv) (every product page read). Interactive page: [index.html](index.html).
 
@@ -63,38 +63,41 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 | Kingston KC3000          |    2 |              39500 | pchouse   | https://www.pchouse.com.bd/kingston-kc3000-2tb-nvme-ssd                              |    19750 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18 (8ch)                                      |                      | C          |                8 |   0.779 |
 | Samsung 990 EVO Plus     |    2 |              39999 | pchouse   | https://www.pchouse.com.bd/samsung-990-evo-plus-2tb-gen4-nvme-ssd                    |    20000 | TLC confirmed | DRAM-less, HMB supported | Samsung Piccolo, 4-channel, 5nm                              |                      | C          |                5 |   0.763 |
 | Kioxia Exceria Pro       |    2 |              35000 | potaka    | https://potakait.com/kioxia-exceria-pro-2tb-ssd                                      |    17500 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                2 |   0.757 |
-| Seagate FireCuda 530     |    2 |              37800 | potaka    | https://potakait.com/seagate-firecuda-530-2tb-pcie-nvme-gaming-ssd                   |    18900 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                1 |   0.737 |
-| Lexar NM790              |    2 |              39000 | ultratech | https://www.ultratech.com.bd/lexar-nm790-2tb-gen-4-ssd                               |    19500 | TLC confirmed | DRAM-less, HMB supported | MaxioTech MAP1602A Falcon Lite                               | controller           | C          |                6 |   0.732 |
-| Netac NV7000             |    2 |              38300 | skyland   | https://www.skyland.com.bd/netac-nv7000-2tb-ssd                                      |    19150 | TLC confirmed | Dedicated DRAM confirmed | InnoGrit IG5236                                              | controller           | C          |                3 |   0.721 |
-| Corsair MP600 Pro XT     |    2 |              48500 | ultratech | https://www.ultratech.com.bd/corsair-mp600-pro-xt-ssd                                |    24250 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                8 |   0.716 |
-| Samsung 990 Pro          |    2 |              48500 | ultratech | https://www.ultratech.com.bd/samsung-990-pro-2tb-ssd                                 |    24250 | TLC confirmed | Dedicated DRAM confirmed | Samsung Pascal (S4LV008), 8nm (one zh page says 7nm)         |                      | C          |                4 |   0.716 |
+| Lexar NM790              |    2 |              37000 | ultratech | https://www.ultratech.com.bd/lexar-nm790-2tb-gen-4-ssd                               |    18500 | TLC confirmed | DRAM-less, HMB supported | MaxioTech MAP1602A Falcon Lite                               | controller           | C          |                6 |   0.754 |
+| Corsair MP600 Pro XT     |    2 |              45500 | ultratech | https://www.ultratech.com.bd/corsair-mp600-pro-xt-ssd                                |    22750 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                8 |   0.742 |
+| Seagate FireCuda 530     |    2 |              37800 | potaka    | https://potakait.com/seagate-firecuda-530-2tb-pcie-nvme-gaming-ssd                   |    18900 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                1 |   0.729 |
+| Samsung 990 Pro          |    2 |              48500 | ultratech | https://www.ultratech.com.bd/samsung-990-pro-2tb-ssd                                 |    24250 | TLC confirmed | Dedicated DRAM confirmed | Samsung Pascal (S4LV008), 8nm (one zh page says 7nm)         |                      | C          |                4 |   0.714 |
+| Netac NV7000             |    2 |              38300 | skyland   | https://www.skyland.com.bd/netac-nv7000-2tb-ssd                                      |    19150 | TLC confirmed | Dedicated DRAM confirmed | InnoGrit IG5236                                              | controller           | C          |                3 |   0.713 |
 | Hiksemi Future / FutureX |    2 |              35700 | techland  | https://www.techlandbd.com/hiksemi-future-2tb-m2-ssd                                 |    17850 | TLC confirmed | DRAM-less, HMB supported | Maxio MAP1602A                                               |                      | A          |                1 |   0.695 |
-| Kingston KC3000          |    4 |              92500 | ultratech | https://www.ultratech.com.bd/kingston-kc3000-4tb-pcie-40-nvme-m2-ssd-with-dram-cache |    23125 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18 (8ch)                                      |                      | C          |                5 |   0.688 |
-| Samsung 980 Pro          |    2 |              46000 | ultratech | https://www.ultratech.com.bd/samsung-980-pro-2tb-pcie-40-m2-nvme-ssd                 |    23000 | TLC confirmed | Dedicated DRAM confirmed | Samsung Elpis (S4LV003)                                      |                      | C          |                1 |   0.661 |
-| Corsair MP600 Pro XT     |    4 |              95000 | skyland   | https://www.skyland.com.bd/corsair-mp600-pro-xt-4tb-ssd                              |    23750 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                3 |   0.659 |
-| XPG Gammix S70 Blade     |    4 |              96000 | ultratech | https://www.ultratech.com.bd/adata-xpg-gammix-s70-blade-4tb-pcie-gen4x4-nvme-ssd     |    24000 | TLC confirmed | Dedicated DRAM confirmed | InnoGrit IG5236                                              |                      | C          |                3 |   0.655 |
+| Kingston KC3000          |    4 |              92500 | ultratech | https://www.ultratech.com.bd/kingston-kc3000-4tb-pcie-40-nvme-m2-ssd-with-dram-cache |    23125 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18 (8ch)                                      |                      | C          |                5 |   0.684 |
+| Samsung 980 Pro          |    2 |              46000 | ultratech | https://www.ultratech.com.bd/samsung-980-pro-2tb-pcie-40-m2-nvme-ssd                 |    23000 | TLC confirmed | Dedicated DRAM confirmed | Samsung Elpis (S4LV003)                                      |                      | C          |                1 |   0.657 |
+| Corsair MP600 Pro XT     |    4 |              95000 | skyland   | https://www.skyland.com.bd/corsair-mp600-pro-xt-4tb-ssd                              |    23750 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                3 |   0.655 |
 | MSI Spatium M480 Pro     |    2 |              51900 | techland  | https://www.techlandbd.com/msi-spatium-m480-pro-2tb-hs-ssd                           |    25950 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18                                            |                      | C          |                2 |   0.651 |
+| XPG Gammix S70 Blade     |    4 |              96000 | ultratech | https://www.ultratech.com.bd/adata-xpg-gammix-s70-blade-4tb-pcie-gen4x4-nvme-ssd     |    24000 | TLC confirmed | Dedicated DRAM confirmed | InnoGrit IG5236                                              |                      | C          |                3 |   0.651 |
 
-## Biggest price drops since 2026-12-04
+## Biggest price drops since 2026-12-05
 
-| name                                                     | retailer   |   prev |   cur |   pct | url                                                             |
-|:---------------------------------------------------------|:-----------|-------:|------:|------:|:----------------------------------------------------------------|
-| MSI SPATIUM S270 480GB SATA 2.5 INCH SSD                 | techland   |   9900 |  8900 | -10.1 | https://www.techlandbd.com/msi-spatium-s270-480gb-ssd           |
-| Western Digital BLACK SN7100 GEN 4 M.2 2280 NVMe 1TB SSD | techland   |  21899 | 19999 |  -8.7 | https://www.techlandbd.com/western-digital-black-sn7100-1tb-ssd |
-| Apacer AS350X 4TB 2.5 Inch SATA III SSD                  | techland   |  60899 | 59000 |  -3.1 | https://www.techlandbd.com/apacer-as350x-4tb-ssd                |
-| Samsung 9100 Pro 1TB PCIe 5.0 M.2 NVMe SSD Black         | techland   |  34000 | 33999 |  -0   | https://www.techlandbd.com/samsung-9100-pro-ssd                 |
+| name                                                      | retailer   |   prev |   cur |   pct | url                                                                     |
+|:----------------------------------------------------------|:-----------|-------:|------:|------:|:------------------------------------------------------------------------|
+| Corsair MP600 PRO XT 2TB M.2 NVMe PCIe Gen. 4 x4 SSD      | ultratech  |  48500 | 45500 |  -6.2 | https://www.ultratech.com.bd/corsair-mp600-pro-xt-ssd                   |
+| ADATA Legend 900 Pro 2TB M.2 2280 PCIe Gen4x4 SSD         | ultratech  |  39000 | 37000 |  -5.1 | https://www.ultratech.com.bd/adata-legend-900-pro-2tb-ssd               |
+| Lexar NM790 2TB Gen 4 NVMe M.2 2280 SSD                   | ultratech  |  39000 | 37000 |  -5.1 | https://www.ultratech.com.bd/lexar-nm790-2tb-gen-4-ssd                  |
+| OCPC MFL-300 128GB M.2 NVME SSD                           | techland   |   4600 |  4400 |  -4.3 | https://www.techlandbd.com/hp-ocpc-128-m2-nvme-ssd                      |
+| OCPC MFL-300 256GB M.2 NVME SSD                           | techland   |   6999 |  6800 |  -2.8 | https://www.techlandbd.com/ocpc-hp-256-m2-nvme-ssd                      |
+| Kingston KC3000 2TB PCIe 4.0 NVMe M.2 SSD With DRAM Cache | ultratech  |  48000 | 47000 |  -2.1 | https://www.ultratech.com.bd/kingston-kc3000-2048gb-nvme-m2-pcie-40-ssd |
+| OCPC MFL-300 512GB M.2 NVME SSD                           | techland   |  11500 | 11300 |  -1.7 | https://www.techlandbd.com/ocpc-512gb-m2-nvme-ssd                       |
+| Ocpc MBL-401 1TB M.2 NVMe PCIe SSD                        | techland   |  23999 | 23700 |  -1.2 | https://www.techlandbd.com/ocpc-mbl-401-1tb-m2-nvme-pcie-ssd            |
 
 ## Biggest price rises
 
 | name                                              | retailer   |   prev |   cur |   pct | url                                        |
 |:--------------------------------------------------|:-----------|-------:|------:|------:|:-------------------------------------------|
-| KingSpec P3 Series 256GB 2.5&#039;&#039; SATA SSD | potaka     |   4400 |  4500 |   2.3 | https://potakait.com/kingspec-p3-256gb-ssd |
+| KingSpec P3 Series 128GB 2.5&#039;&#039; SATA SSD | potaka     |   2750 |  3000 |   9.1 | https://potakait.com/kingspec-p3-128gb-ssd |
 
 ## Back in stock (sold-out prices are never compared)
 
-| name                                                      | retailer   |   cur | url                                                                  |
-|:----------------------------------------------------------|:-----------|------:|:---------------------------------------------------------------------|
-| NEO FORZA NFP495PCI50 500GB M.2 2280 NVMe PCIe GEN3X4 SSD | selltech   | 10500 | https://www.selltech.com.bd/neo-forza-nfp495pci50-ssd                |
-| KingSpec ONE BOOM PCIe 4.0 X400 512GB Gen4 NVMe SSD       | selltech   | 11000 | https://www.selltech.com.bd/kingspec-one-boom-pcie-40-x400-512gb-ssd |
+| name                            | retailer   |   cur | url                                                |
+|:--------------------------------|:-----------|------:|:---------------------------------------------------|
+| OCPC MFL-300 128GB M.2 NVMe SSD | startech   |  4600 | https://www.startech.com.bd/ocpc-mfl-300-128gb-ssd |
 
 Left out here, kept in shortlist.csv: rows under 60% of the model's in-stock median (suspicious_low), out-of-stock rows, and rows with too little hardware evidence (thin_evidence).
