@@ -1,7 +1,7 @@
 # BD SSD Ledger
 
 SSD prices and hardware revisions across 12 Bangladeshi PC shops, scored for a PCIe Gen4 x4 M.2 slot (B650).
-Generated 2026-12-07T23:53:17+00:00 UTC. Newest prices read 2026-12-08 (Bangladesh date). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
+Generated 2026-12-08T23:55:42+00:00 UTC. Newest prices read 2026-12-09 (Bangladesh date). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
 
 Machine-readable: [data.json](data.json) (everything the page shows), [shortlist.csv](shortlist.csv) (model x capacity, scored), [listings.csv](listings.csv) (every product page read). Interactive page: [index.html](index.html).
 
@@ -75,52 +75,19 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 | Corsair MP600 Pro XT     |    4 |              95000 | skyland   | https://www.skyland.com.bd/corsair-mp600-pro-xt-4tb-ssd                              |    23750 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                         |                      | C          |                3 |   0.655 |
 | MSI Spatium M480 Pro     |    2 |              51900 | techland  | https://www.techlandbd.com/msi-spatium-m480-pro-2tb-hs-ssd                           |    25950 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18                                            |                      | C          |                2 |   0.651 |
 
-## Biggest price drops since 2026-12-07
+## Biggest price drops since 2026-12-08
 
-| name                                                                  | retailer   |   prev |   cur |   pct | url                                                                              |
-|:----------------------------------------------------------------------|:-----------|-------:|------:|------:|:---------------------------------------------------------------------------------|
-| Lexar NM790 1TB Gen 4 NVMe M.2 2280 SSD                               | ultratech  |  23500 | 19999 | -14.9 | https://www.ultratech.com.bd/lexar-nm790-1tb-gen-4-nvme-m2-2280-ssd              |
-| Apacer AS340 Panther 120GB 2.5-inch SATA III SSD                      | pqs        |   4250 |  3649 | -14.1 | https://www.pqs.com.bd/apacer-as340-panther-120gb-2-5-inch-sata-3-ssd            |
-| Apacer AS2280P4 1TB M.2 PCIe SSD                                      | pqs        |  20650 | 18249 | -11.6 | https://www.pqs.com.bd/apacer-as2280p4-1tb-m-2-pcie-ssd                          |
-| PATRIOT VIPER Gaming VP4300 Lite 500GB PCIe Gen4 x4 M.2 NVMe SSD      | ultratech  |  13000 | 11500 | -11.5 | https://www.ultratech.com.bd/patriot-vp4300-lite-500gb-internal-ssd              |
-| PATRIOT VIPER Gaming VP4300 Lite 1TB PCIe Gen4 x4 M.2 NVMe SSD        | ultratech  |  22500 | 19999 | -11.1 | https://www.ultratech.com.bd/patriot-viper-gaming-vp4300-lite-ssd                |
-| Apacer AS2280Q4L 1TB M.2 2280 Internal SSD #AP1TBAS2280Q4L-1          | pqs        |  24750 | 22249 | -10.1 | https://www.pqs.com.bd/apacer-as2280q4l-1tb-m.2-2280-internal-ssd                |
-| Apacer AS2280Q4U 1TB M.2 2280 NVMe PCIe Gen4 x4 SSD #AP1TBAS2280Q4U-1 | pqs        |  24750 | 22249 | -10.1 | https://www.pqs.com.bd/apacer-as2280q4u-internal-ssd                             |
-| Lexar NM790 1TB M.2 NVMe PCIe Gen4 SSD with Heatsink                  | ultratech  |  26500 | 24500 |  -7.5 | https://www.ultratech.com.bd/lexar-nm790-1tb-m2-nvme-pcie-gen4-ssd-with-heatsink |
-| Apacer AST280 480GB M.2 SATA III SSD                                  | pqs        |   9250 |  8749 |  -5.4 | https://www.pqs.com.bd/apacer-ast280-480gb-m-2-sata-3-ssd                        |
-| OCPC XTL-200 256GB 2.5" SATA III SSD                                  | pqs        |   5600 |  5349 |  -4.5 | https://www.pqs.com.bd/ocpc-xtl-200-256gb-2-5-inch-sata-iii-ssd                  |
-| OCPC XTL-200 128GB 2.5" SATA III SSD                                  | pqs        |   3600 |  3449 |  -4.2 | https://www.pqs.com.bd/ocpc-xtl-200-128gb-2-5-inch-sata-iii-ssd                  |
-| Western Digital BLACK SN7100 1TB PCIe Gen4 NVMe SSD                   | ultratech  |  20999 | 20500 |  -2.4 | https://www.ultratech.com.bd/western-digital-black-sn7100-1tb-pcie-gen4-nvme-ssd |
-| Transcend 115S 500GB M.2 2280 (M-Key) PCIe Gen3x4 SSD #TS500GMTE115S  | ryans      |  12800 | 12500 |  -2.3 | https://www.ryans.com/transcend-115s-500gb-m.2-2280-m-key-pcie-gen3x4-ssd        |
-| OCPC XTL-200 512GB 2.5" SATA III SSD                                  | pqs        |   9000 |  8949 |  -0.6 | https://www.pqs.com.bd/ocpc-xtl-200-512gb-2-5-inch-sata-iii-ssd                  |
-| Apacer AS350X 4TB 2.5 Inch SATAIII SSD #AP4TBAS350XR-1                | pqs        |  64500 | 64249 |  -0.4 | https://www.pqs.com.bd/apacer-as350x-4tb-2.5-inch-sataiii-ssd                    |
+| name                                            | retailer   |   prev |   cur |   pct | url                                                             |
+|:------------------------------------------------|:-----------|-------:|------:|------:|:----------------------------------------------------------------|
+| Oscoo ON901 256GB M.2 2280 NVMe PCIe Gen3x4 SSD | ultratech  |   6500 |  6000 |  -7.7 | https://www.ultratech.com.bd/oscoo-on901-256gb-m2-2280-pcie-ssd |
+| OSCOO ON900 256GB PCIe Gen3 M.2 NVMe SSD        | ultratech  |   6500 |  6000 |  -7.7 | https://www.ultratech.com.bd/oscoo-on900-256gb-m2-ssd           |
 
 ## Biggest price rises
 
-| name                                                                                | retailer   |   prev |   cur |   pct | url                                                                    |
-|:------------------------------------------------------------------------------------|:-----------|-------:|------:|------:|:-----------------------------------------------------------------------|
-| Apacer AS350 Panther 512GB 2.5-inch SATA III SSD                                    | pqs        |   9150 | 12249 |  33.9 | https://www.pqs.com.bd/apacer-as350-panther-512gb-2-5-inch-sata-3-ssd  |
-| Apacer AS2280P4 512GB M.2 PCIe SSD                                                  | pqs        |  10750 | 11749 |   9.3 | https://www.pqs.com.bd/apacer-as2280p4-512gb-m-2-pcie-ssd              |
-| Apacer AS350X 2TB 2.5 Inch SATAIII Internal SSD #AP2TBAS350XR-1                     | pqs        |  32450 | 35249 |   8.6 | https://www.pqs.com.bd/apacer-as350x-2tb-2.5-inch-sataiii-internal-ssd |
-| Apacer AS350 Panther 1TB 2.5-inch SATA III SSD                                      | pqs        |  19450 | 20749 |   6.7 | https://www.pqs.com.bd/apacer-as350-panther-1tb-2-5-inch-sata-3-ssd    |
-| AITC KINGSMAN S1000 1TB M.2 2280 PCIe Gen5x4 NVMe 2.0 SSD With DRAM &amp; Heatshink | skyland    |  29000 | 30500 |   5.2 | https://www.skyland.com.bd/aitc-kingsman-s1000-1tb-ssd                 |
-| OCPC MFL-300 128GB M.2 NVME SSD                                                     | pqs        |   4400 |  4549 |   3.4 | https://www.pqs.com.bd/hp-ocpc-128-m2-nvme-ssd                         |
-| Kingston KC3000 512GB PCIe 4.0 NVMe M.2 SSD                                         | pqs        |  18000 | 18499 |   2.8 | https://www.pqs.com.bd/kingston-kc3000-nvme-512gb-ssd                  |
-| OCPC MFL-300 256GB M.2 NVME SSD                                                     | pqs        |   6800 |  6949 |   2.2 | https://www.pqs.com.bd/ocpc-hp-256-m2-nvme-ssd                         |
-| OCPC MFL-300 512GB M.2 NVME SSD                                                     | pqs        |  11300 | 11449 |   1.3 | https://www.pqs.com.bd/ocpc-512gb-m2-nvme-ssd                          |
+_none_
 
 ## Back in stock (sold-out prices are never compared)
 
-| name                                                                                                     | retailer   |   cur | url                                                                 |
-|:---------------------------------------------------------------------------------------------------------|:-----------|------:|:--------------------------------------------------------------------|
-| Netac SA500 120GB 2.5 Inch SATAIII SSD #NT01SA500-120G-S3X / NT01SA500-120-S3X                           | ryans      |  3250 | https://www.ryans.com/netac-sa500-120gb-2.5-inch-sataiii-ssd        |
-| OSCOO OS002 128GB 2.5 Inch SATAIII SSD                                                                   | ryans      |  3700 | https://www.ryans.com/oscoo-os002-128gb-ssd                         |
-| Lexar NM620 512GB M.2 2280 PCIe Gen 3 x 4 SSD #LNM620X512G-RNNNG / LNM620X512G-RNNNU / LNM620X512G-RNNNC | ryans      | 12500 | https://www.ryans.com/lexar-nm620-512gb-m.2-2280-pcie-gen-3-x-4-ssd |
-| OSCOO ON901 1TB M.2 2280 NVMe PCIe Gen3x4 SSD                                                            | ryans      | 18500 | https://www.ryans.com/oscoo-on901-1tb-ssd                           |
-| Ocpc MBL-401 1TB M.2 NVMe PCIe SSD                                                                       | pqs        | 23949 | https://www.pqs.com.bd/ocpc-mbl-401-1tb-m2-nvme-pcie-ssd            |
-| OCPC MBL-401 2TB GEN4 M.2 NVMe SSD                                                                       | pqs        | 41949 | https://www.pqs.com.bd/ocpc-mbl-401-2tb-desktop-ssd                 |
-| OCPC MFL-300 1TB M.2 NVME SSD                                                                            | pqs        | 19949 | https://www.pqs.com.bd/ocpc-mfl-300-1-tb-nvme-ssd                   |
-| OCPC XTL-200 1TB 2.5" INTERNAL SATA SSD                                                                  | pqs        | 15949 | https://www.pqs.com.bd/ocpc-xtl-200-1-tb-sata-ssd                   |
-| MiPhi MP700G4 1TB M.2 PCIe Gen-4 NVMe SSD With DRAM                                                      | techland   | 26399 | https://www.techlandbd.com/miphi-mp700g4-1tb-m2-gen-4-ssd-dram      |
+_none_
 
 Left out here, kept in shortlist.csv: rows under 60% of the model's in-stock median (suspicious_low), out-of-stock rows, and rows with too little hardware evidence (thin_evidence).
