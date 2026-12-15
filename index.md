@@ -1,7 +1,7 @@
 # BD SSD Ledger
 
 SSD prices and hardware revisions across 12 Bangladeshi PC shops, scored for a PCIe Gen4 x4 M.2 slot (B650).
-Generated 2026-12-13T23:59:11+00:00 UTC. Newest prices read 2026-12-14 (Bangladesh date). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
+Generated 2026-12-15T23:58:16+00:00 UTC. Newest prices read 2026-12-16 (Bangladesh date). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
 
 Machine-readable: [data.json](data.json) (everything the page shows), [shortlist.csv](shortlist.csv) (model x capacity, scored), [listings.csv](listings.csv) (every product page read). Interactive page: [index.html](index.html).
 
@@ -28,7 +28,7 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 | Team T-Force Cardea A440 Lite |  0.5 |              13000 | ultratech | https://www.ultratech.com.bd/team-t-force-cardea-a440-lite-512gb-m2-pcie-gen4-ssd |    26000 | TLC confirmed      | DRAM-less, HMB supported | Phison PS5027-E27T                                           |                      | C          |                1 |   0.661 |
 | Netac NV5000                  |  0.5 |              11000 | skyland   | https://www.skyland.com.bd/netac-nv5000-n-500gb-ssd                               |    22000 | TLC confirmed      | Revision-dependent       | Phison E16 (PCIe 4.0 per TPU entry)                          | controller + DRAM    | C          |                5 |   0.651 |
 | Lexar NM800 Pro               |  0.5 |              15000 | skyland   | https://www.skyland.com.bd/lexar-nm800-pro-500gb-ssd                              |    30000 | TLC confirmed      | Dedicated DRAM confirmed | InnoGrit IG5236 (8ch)                                        |                      | C          |                4 |   0.641 |
-| Kingston KC3000               |  0.5 |              18499 | pqs       | https://www.pqs.com.bd/kingston-kc3000-nvme-512gb-ssd                             |    36998 | TLC confirmed      | Dedicated DRAM confirmed | Phison PS5018-E18 (8ch)                                      |                      | C          |                8 |   0.62  |
+| Kingston KC3000               |  0.5 |              18300 | techland  | https://www.techlandbd.com/kingston-kc3000-512gb-nvme-m2-pcie-40-ssd              |    36600 | TLC confirmed      | Dedicated DRAM confirmed | Phison PS5018-E18 (8ch)                                      |                      | C          |                8 |   0.62  |
 | Kingston NV3                  |  0.5 |              10999 | techland  | https://www.techlandbd.com/kingston-nv3-500gb-m2-gen4-ssd                         |    21998 | Revision-dependent | DRAM-less, HMB supported | Silicon Motion SM2268XT2                                     | controller + NAND    | C          |                9 |   0.619 |
 | Hiksemi Future / FutureX      |  0.5 |              13900 | techland  | https://www.techlandbd.com/hiksemi-future-lite-m2-nvme-pcie-gen4-512gb-ssd        |    27800 | TLC confirmed      | DRAM-less, HMB supported | Maxio MAP1602A                                               |                      | A          |                1 |   0.615 |
 | XPG Gammix S70 Blade          |  0.5 |              16900 | pqs       | https://www.pqs.com.bd/adata-xpg-gammix-s70-blade-ssd                             |    33800 | TLC confirmed      | Dedicated DRAM confirmed | InnoGrit IG5236                                              |                      | C          |                3 |   0.606 |
@@ -39,9 +39,9 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 
 | Model                      |   TB |   Best price (BDT) | Shop      | URL                                                                                     |   BDT/TB | NAND          | DRAM                     | Controller                                                                                                                        | Varies by revision   | Evidence   |   Shops in stock |   Score |
 |:---------------------------|-----:|-------------------:|:----------|:----------------------------------------------------------------------------------------|---------:|:--------------|:-------------------------|:----------------------------------------------------------------------------------------------------------------------------------|:---------------------|:-----------|-----------------:|--------:|
-| WD Black SN7100            |    1 |              19999 | startech  | https://www.startech.com.bd/western-digital-sn7100-1tb-ssd                              |    19999 | TLC confirmed | DRAM-less, HMB supported | SanDisk/WD in-house (A101-000172-A1, 'Polaris 3'), 4-channel                                                                      |                      | C          |                8 |   0.809 |
+| WD Black SN7100            |    1 |              19999 | startech  | https://www.startech.com.bd/western-digital-sn7100-1tb-ssd                              |    19999 | TLC confirmed | DRAM-less, HMB supported | SanDisk/WD in-house (A101-000172-A1, 'Polaris 3'), 4-channel                                                                      |                      | C          |                7 |   0.809 |
 | Colorful CN700 / CN700 Pro |    1 |              19999 | pchouse   | https://www.pchouse.com.bd/colorful-cn700-pro-1tb-m.2-nvme-ssd                          |    19999 | TLC confirmed | DRAM-less, HMB supported | MaxioTech MAP1602A Falcon Lite                                                                                                    |                      | B          |                4 |   0.797 |
-| Samsung 990 EVO Plus       |    1 |              23999 | techland  | https://www.techlandbd.com/samsung-1tb-990-evo-plus-m2-internal-ssd                     |    23999 | TLC confirmed | DRAM-less, HMB supported | Samsung Piccolo, 4-channel, 5nm                                                                                                   |                      | C          |                4 |   0.734 |
+| Samsung 990 EVO Plus       |    1 |              23990 | techland  | https://www.techlandbd.com/samsung-1tb-990-evo-plus-m2-internal-ssd                     |    23990 | TLC confirmed | DRAM-less, HMB supported | Samsung Piccolo, 4-channel, 5nm                                                                                                   |                      | C          |                4 |   0.734 |
 | KingSpec XG7000            |    1 |              16999 | techland  | https://www.techlandbd.com/kingspec-xg7000-1tb-gen4-nvme-ssd                            |    16999 | TLC confirmed | DRAM-less, HMB supported | Maxio (maker, model unnamed); MAP1602A per TPU DB (1TB); IG5236 claim (some 4TB, community); SM2259XT per pchardware (unverified) | controller           | C          |                4 |   0.726 |
 | Corsair MP600 Pro XT       |    1 |              26500 | ultratech | https://www.ultratech.com.bd/corsair-mp600-pro-xt-1tb-m2-nvme-pcie-gen-4-x4-ssd         |    26500 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18-41                                                                                                              |                      | C          |                7 |   0.712 |
 | Corsair MP600 Elite        |    1 |              26400 | ryans     | https://www.ryans.com/corsair-mp600-elite-1tb-m.2-2280-nvme-pcie-gen4x4-ssd             |    26400 | TLC confirmed | DRAM-less, HMB supported | Phison E27T (4ch, 12nm)                                                                                                           |                      | C          |                4 |   0.71  |
@@ -75,40 +75,45 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 | MSI Spatium M480 Pro     |    2 |              51900 | techland  | https://www.techlandbd.com/msi-spatium-m480-pro-2tb-hs-ssd                           |    25950 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18                                            |                      | C          |                2 |   0.651 |
 | XPG Gammix S70 Blade     |    4 |              96000 | ultratech | https://www.ultratech.com.bd/adata-xpg-gammix-s70-blade-4tb-pcie-gen4x4-nvme-ssd     |    24000 | TLC confirmed | Dedicated DRAM confirmed | InnoGrit IG5236                                              |                      | C          |                3 |   0.651 |
 
-## Biggest price drops since 2026-12-13
+## Biggest price drops since 2026-12-14
 
-| name                                                               | retailer   |   prev |   cur |   pct | url                                                                      |
-|:-------------------------------------------------------------------|:-----------|-------:|------:|------:|:-------------------------------------------------------------------------|
-| Kingston NV3 1TB M.2 2280 NVMe PCIe Gen4 Internal SSD              | techland   |  21800 | 16999 | -22   | https://www.techlandbd.com/kingston-nv3-1tb-m2-gen4-ssd                  |
-| Acer Predator GM7000 1TB PCIe4.0 M.2 SSD With DRAM                 | skyland    |  30699 | 24999 | -18.6 | https://www.skyland.com.bd/acer-predator-gm7000-1tb-pcIe4-ssd-with-dram  |
-| Acer Predator GM7000 1TB PCIe4.0 M.2 SSD With DRAM                 | skyland    |  30699 | 24999 | -18.6 | https://www.skyland.com.bd/acer-predator-gm7000-1tb-pcie4-ssd-with-dram  |
-| Kingston NV3 500GB NVMe M.2 2280 PCIe Gen4 Internal SSD            | techland   |  13299 | 10999 | -17.3 | https://www.techlandbd.com/kingston-nv3-500gb-m2-gen4-ssd                |
-| Colorful CN600 PRO 256GB M.2 NVMe SSD                              | pchouse    |   6300 |  5299 | -15.9 | https://www.pchouse.com.bd/colorful-cn600-pro-256gb-m.2-nvme-ssd         |
-| Colorful CN700 PRO 512GB PCIe4.0 M.2 NVMe SSD                      | pchouse    |  13500 | 11999 | -11.1 | https://www.pchouse.com.bd/colorful-cn700-pro-512gb-pcie4.0-m.2-nvme-ssd |
-| Colorful CN600 PRO 512GB M.2 NVMe SSD                              | pchouse    |  10800 |  9999 |  -7.4 | https://www.pchouse.com.bd/colorful-cn600-pro-512gb-m.2-nvme-ssd         |
-| Colorful CN600 512GB M.2 NVMe SSD                                  | pchouse    |   9500 |  8899 |  -6.3 | https://www.pchouse.com.bd/colorful-cn600-512gb-m.2-nvme-ssd             |
-| Corsair MP600 PRO NH 1TB PCIe Gen4 x4 NVMe M.2 SSD With DRAM Cache | skyland    |  27899 | 27700 |  -0.7 | https://www.skyland.com.bd/corsair-mp600-pro-nh-1tb-nvme-ssd             |
+| name                                                                  | retailer   |   prev |   cur |   pct | url                                                                          |
+|:----------------------------------------------------------------------|:-----------|-------:|------:|------:|:-----------------------------------------------------------------------------|
+| Kingston KC3000 2048GB NVMe M.2 PCIe 4.0 SSD With DRAM Cache          | techland   |  48200 | 39999 | -17   | https://www.techlandbd.com/kingston-kc3000-2048gb-nvme-m2-ssd                |
+| Kingston NV3 500GB M.2 PCIe Gen 4.0 NVMe SSD                          | startech   |  13299 | 11999 |  -9.8 | https://www.startech.com.bd/kingston-nv3-500gb-nvme-ssd                      |
+| Arctic M2 Pro Aluminium M.2 Drives SSD Cooler                         | techland   |   1050 |   999 |  -4.9 | https://www.techlandbd.com/arctic-m2-pro-ssd-cooler                          |
+| Kingston FURY Renegade 500GB PCIe 4.0 NVMe M.2 Internal SSD WITH DRAM | techland   |  18500 | 17999 |  -2.7 | https://www.techlandbd.com/kingston-fury-renegade-500gb-pcie-ssd             |
+| Alimoto S100 128GB 2.5 inch SATA Solid State Drive                    | techland   |   2550 |  2499 |  -2   | https://www.techlandbd.com/alimoto-s100-128gb-25-inch-sata-solid-state-drive |
+| Addlink S70 Lite 256GB M.2 2280 PCIe NVMe SSD                         | techland   |   5799 |  5699 |  -1.7 | https://www.techlandbd.com/addlink-s70-lite-256gb-nvme-ssd                   |
+| Apacer AS2280Q4U 1TB M.2 2280 NVMe PCIe Gen4 x4 SSD                   | techland   |  21300 | 20999 |  -1.4 | https://www.techlandbd.com/apacer-as2280q4u-1tb-ssd                          |
+| Kingston KC3000 512GB NVMe M.2 PCIe 4.0 SSD With DRAM Cache           | techland   |  18500 | 18300 |  -1.1 | https://www.techlandbd.com/kingston-kc3000-512gb-nvme-m2-pcie-40-ssd         |
+| Adata SC730 1TB USB 3.2 Portable SSD                                  | techland   |  23999 | 23799 |  -0.8 | https://www.techlandbd.com/adata-sc730-1tb-portable-ssd                      |
+| Apacer AS725 Magnetic 512GB USB 3.2 Gen 2 Portable SSD                | techland   |  12500 | 12399 |  -0.8 | https://www.techlandbd.com/apacer-as725-magnetic-portable-ssd                |
+| Apacer AS2280Q4L 1TB M.2 PCIe Gen 4 NVMe 2.0 SSD                      | techland   |  19000 | 18900 |  -0.5 | https://www.techlandbd.com/apacer-as2280q4l-1tb-ssd                          |
+| Kingston KC3000 4TB PCIe 4.0 NVMe M.2 SSD                             | startech   |  92799 | 92699 |  -0.1 | https://www.startech.com.bd/kingston-kc3000-nvme-4tb-ssd                     |
+| Adata SC735 1000GB USB 3.2 External SSD                               | techland   |  22300 | 22299 |  -0   | https://www.techlandbd.com/adata-sc735-external-ssd                          |
+| ADATA SC730 512GB USB Type-A & Type-C Portable SSD                    | techland   |   8200 |  8199 |  -0   | https://www.techlandbd.com/adata-sc730-512gb-portable-ssd                    |
+| Samsung 1TB 990 EVO Plus PCIe 4.0 x4 NVMe 2.0 Internal SSD            | techland   |  23999 | 23990 |  -0   | https://www.techlandbd.com/samsung-1tb-990-evo-plus-m2-internal-ssd          |
 
 ## Biggest price rises
 
-| name                                                                  | retailer   |   prev |   cur |   pct | url                                                                        |
-|:----------------------------------------------------------------------|:-----------|-------:|------:|------:|:---------------------------------------------------------------------------|
-| Lexar NM790 1TB Gen 4 NVMe M.2 2280 SSD                               | ultratech  |  19999 | 23500 |  17.5 | https://www.ultratech.com.bd/lexar-nm790-1tb-gen-4-nvme-m2-2280-ssd        |
-| NEO FORZA NFP445PCI50-44H1200 500GB M.2 2280 NVMe SSD                 | techland   |  10999 | 12500 |  13.6 | https://www.techlandbd.com/neo-forza-nfp445pci50-44h1200-500gb-nvme-ssd    |
-| Team MP33 256GB M.2 PCIe SSD                                          | pchouse    |   7500 |  8300 |  10.7 | https://www.pchouse.com.bd/team-mp33-256gb-ssd                             |
-| Colorful CN700 PLUS 1TB PCIe Gen 4 NVMe M.2 SSD                       | pchouse    |  19500 | 21500 |  10.3 | https://www.pchouse.com.bd/colorful-cn700-plus-1tb-pcie-gen-4-nvme-m.2-ssd |
-| BIOSTAR M760 256GB M.2 2280 PCIe Gen3x4 NVMe SSD                      | ryans      |   5999 |  6300 |   5   | https://www.ryans.com/biostar-m760-256gb-m.2-nvme-ssd                      |
-| TwinMOS Alpha Pro 128GB M.2 2280 PCIe NVMe Gen.3 SSD #NVMEDGBM2280-3Y | ryans      |   4100 |  4150 |   1.2 | https://www.ryans.com/twinmos-128gb-m.2-2280-pcie-nvme-gen.3-ssd           |
+| name                                                               | retailer   |   prev |   cur |   pct | url                                                                                     |
+|:-------------------------------------------------------------------|:-----------|-------:|------:|------:|:----------------------------------------------------------------------------------------|
+| Colorful CN600 PRO 256GB M.2 NVMe SSD                              | startech   |   5299 |  5999 |  13.2 | https://www.startech.com.bd/colorful-cn600-pro-256gb-nvme-ssd                           |
+| COLORFUL CN600 PRO 256GB M.2 PCI-E NVMe Internal SSD               | techland   |   5299 |  6000 |  13.2 | https://www.techlandbd.com/colorful-cn600-pro-256gb-m2-nvme-ssd                         |
+| ATLAS RAVEN H61 V3 Motherboard with DDR3, HDMI &amp; M.2 NVMe Slot | selltech   |   2470 |  2600 |   5.3 | https://www.selltech.com.bd/atlas-raven-h61-v3-motherboard-with-ddr3-hdmi-m-2-nvme-slot |
+| Kingston NV3 1TB M.2 PCIe Gen 4.0 NVMe SSD                         | startech   |  21800 | 22900 |   5   | https://www.startech.com.bd/kingston-nv3-1tb-nvme-ssd                                   |
+| MSI SPATIUM M571 DLP 2TB PCIe 5.0 NVMe M.2 SSD                     | pqs        |  62000 | 65000 |   4.8 | https://www.pqs.com.bd/msi-spatium-m571-dlp-2tb-pcie-50-nvme-m2-ssd                     |
+| MSI SPATIUM M470 PRO 500GB PCIe 4.0 NVMe M.2 SSD                   | pqs        |  13500 | 13899 |   3   | https://www.pqs.com.bd/msi-spatium-m470-pro-500gb-pcie-40-nvme-m2-ssd                   |
+| OCPC MFL-300 512GB Gen3 NVMe M.2 2280 SSD                          | pcbstore   |  11400 | 11500 |   0.9 | https://pcbstore.com.bd/product/ocpc-mfl-300-512gb-gen3-nvme-m-2-2280-ssd               |
+| Samsung 9100 Pro 1TB PCIe 5.0 M.2 NVMe SSD Black                   | techland   |  33999 | 34000 |   0   | https://www.techlandbd.com/samsung-9100-pro-ssd                                         |
 
 ## Back in stock (sold-out prices are never compared)
 
-| name                                                                    | retailer   |   cur | url                                                                    |
-|:------------------------------------------------------------------------|:-----------|------:|:-----------------------------------------------------------------------|
-| Netac NV2000 256GB M.2 2280 PCIe 3.0 x4 NVMe SSD                        | ryans      |  6600 | https://www.ryans.com/netac-nv2000-256gb-m.2-2280-pcie-3.0-x4-nvme-ssd |
-| Neo Forza NFP4Q5 1TB M.2 2280 NVMe PCIe Gen4x4 SSD #NFP4Q5PCI10-44H5200 | ryans      | 22500 | https://www.ryans.com/neo-forza-nfp4q5-1tb-ssd                         |
-| OSCOO ON1000 1TB PCIe GEN4.0 NVMe M.2 SSD                               | techland   | 20900 | https://www.techlandbd.com/oscoo-on1000-1tb-pcie-m2-ssd                |
-| COLORFUL SL500 512GB 2.5'' SATA III SSD                                 | pchouse    |  7500 | https://www.pchouse.com.bd/colorful-sl500-512gb-2.5''-sata-iii-ssd     |
-| Colorful CN600 PRO 1TB M.2 NVMe SSD                                     | pchouse    | 18200 | https://www.pchouse.com.bd/colorful-cn600-pro-1tb-nvme-ssd             |
-| Biostar S160 256GB 2.5-inch SATAIII SSD                                 | startech   |  5199 | https://www.startech.com.bd/biostar-s160-256gb-ssd                     |
+| name                                                          | retailer   |   cur | url                                                                  |
+|:--------------------------------------------------------------|:-----------|------:|:---------------------------------------------------------------------|
+| Lexar Professional NM1090 Pro 1TB M.2 2280 PCIe Gen5 NVMe SSD | ryans      | 36500 | https://www.ryans.com/lexar-professional-nm1090-pro-1tb-m.2-2280-ssd |
+| Netac NV3000 1TB M.2 2280 NVMe SSD                            | ultratech  | 18500 | https://www.ultratech.com.bd/netac-nv3000-1tb-m2-2280-nvme-ssd       |
+| MSI SPATIUM M560 1TB PCIe 5.0 NVMe M.2 SSD                    | pqs        | 31999 | https://www.pqs.com.bd/msi-spatium-m560-1tb-pcie-50-nvme-m2-ssd      |
 
 Left out here, kept in shortlist.csv: rows under 60% of the model's in-stock median (suspicious_low), out-of-stock rows, and rows with too little hardware evidence (thin_evidence).
