@@ -1,7 +1,7 @@
 # BD SSD Ledger
 
 SSD prices and hardware revisions across 12 Bangladeshi PC shops, scored for a PCIe Gen4 x4 M.2 slot (B650).
-Generated 2026-12-15T23:58:16+00:00 UTC. Newest prices read 2026-12-16 (Bangladesh date). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
+Generated 2026-12-16T23:58:12+00:00 UTC. Newest prices read 2026-12-17 (Bangladesh date). Older rows stay in listings.csv and data.json with their own observed time; after 3 days they no longer count as in stock. Prices in BDT.
 
 Machine-readable: [data.json](data.json) (everything the page shows), [shortlist.csv](shortlist.csv) (model x capacity, scored), [listings.csv](listings.csv) (every product page read). Interactive page: [index.html](index.html).
 
@@ -75,45 +75,16 @@ Score = 20% nand + 8% dram + 12% evidence + 8% reviewed + 6% warranty + 6% endur
 | MSI Spatium M480 Pro     |    2 |              51900 | techland  | https://www.techlandbd.com/msi-spatium-m480-pro-2tb-hs-ssd                           |    25950 | TLC confirmed | Dedicated DRAM confirmed | Phison PS5018-E18                                            |                      | C          |                2 |   0.651 |
 | XPG Gammix S70 Blade     |    4 |              96000 | ultratech | https://www.ultratech.com.bd/adata-xpg-gammix-s70-blade-4tb-pcie-gen4x4-nvme-ssd     |    24000 | TLC confirmed | Dedicated DRAM confirmed | InnoGrit IG5236                                              |                      | C          |                3 |   0.651 |
 
-## Biggest price drops since 2026-12-14
+## Biggest price drops since 2026-12-16
 
-| name                                                                  | retailer   |   prev |   cur |   pct | url                                                                          |
-|:----------------------------------------------------------------------|:-----------|-------:|------:|------:|:-----------------------------------------------------------------------------|
-| Kingston KC3000 2048GB NVMe M.2 PCIe 4.0 SSD With DRAM Cache          | techland   |  48200 | 39999 | -17   | https://www.techlandbd.com/kingston-kc3000-2048gb-nvme-m2-ssd                |
-| Kingston NV3 500GB M.2 PCIe Gen 4.0 NVMe SSD                          | startech   |  13299 | 11999 |  -9.8 | https://www.startech.com.bd/kingston-nv3-500gb-nvme-ssd                      |
-| Arctic M2 Pro Aluminium M.2 Drives SSD Cooler                         | techland   |   1050 |   999 |  -4.9 | https://www.techlandbd.com/arctic-m2-pro-ssd-cooler                          |
-| Kingston FURY Renegade 500GB PCIe 4.0 NVMe M.2 Internal SSD WITH DRAM | techland   |  18500 | 17999 |  -2.7 | https://www.techlandbd.com/kingston-fury-renegade-500gb-pcie-ssd             |
-| Alimoto S100 128GB 2.5 inch SATA Solid State Drive                    | techland   |   2550 |  2499 |  -2   | https://www.techlandbd.com/alimoto-s100-128gb-25-inch-sata-solid-state-drive |
-| Addlink S70 Lite 256GB M.2 2280 PCIe NVMe SSD                         | techland   |   5799 |  5699 |  -1.7 | https://www.techlandbd.com/addlink-s70-lite-256gb-nvme-ssd                   |
-| Apacer AS2280Q4U 1TB M.2 2280 NVMe PCIe Gen4 x4 SSD                   | techland   |  21300 | 20999 |  -1.4 | https://www.techlandbd.com/apacer-as2280q4u-1tb-ssd                          |
-| Kingston KC3000 512GB NVMe M.2 PCIe 4.0 SSD With DRAM Cache           | techland   |  18500 | 18300 |  -1.1 | https://www.techlandbd.com/kingston-kc3000-512gb-nvme-m2-pcie-40-ssd         |
-| Adata SC730 1TB USB 3.2 Portable SSD                                  | techland   |  23999 | 23799 |  -0.8 | https://www.techlandbd.com/adata-sc730-1tb-portable-ssd                      |
-| Apacer AS725 Magnetic 512GB USB 3.2 Gen 2 Portable SSD                | techland   |  12500 | 12399 |  -0.8 | https://www.techlandbd.com/apacer-as725-magnetic-portable-ssd                |
-| Apacer AS2280Q4L 1TB M.2 PCIe Gen 4 NVMe 2.0 SSD                      | techland   |  19000 | 18900 |  -0.5 | https://www.techlandbd.com/apacer-as2280q4l-1tb-ssd                          |
-| Kingston KC3000 4TB PCIe 4.0 NVMe M.2 SSD                             | startech   |  92799 | 92699 |  -0.1 | https://www.startech.com.bd/kingston-kc3000-nvme-4tb-ssd                     |
-| Adata SC735 1000GB USB 3.2 External SSD                               | techland   |  22300 | 22299 |  -0   | https://www.techlandbd.com/adata-sc735-external-ssd                          |
-| ADATA SC730 512GB USB Type-A & Type-C Portable SSD                    | techland   |   8200 |  8199 |  -0   | https://www.techlandbd.com/adata-sc730-512gb-portable-ssd                    |
-| Samsung 1TB 990 EVO Plus PCIe 4.0 x4 NVMe 2.0 Internal SSD            | techland   |  23999 | 23990 |  -0   | https://www.techlandbd.com/samsung-1tb-990-evo-plus-m2-internal-ssd          |
+_none_
 
 ## Biggest price rises
 
-| name                                                               | retailer   |   prev |   cur |   pct | url                                                                                     |
-|:-------------------------------------------------------------------|:-----------|-------:|------:|------:|:----------------------------------------------------------------------------------------|
-| Colorful CN600 PRO 256GB M.2 NVMe SSD                              | startech   |   5299 |  5999 |  13.2 | https://www.startech.com.bd/colorful-cn600-pro-256gb-nvme-ssd                           |
-| COLORFUL CN600 PRO 256GB M.2 PCI-E NVMe Internal SSD               | techland   |   5299 |  6000 |  13.2 | https://www.techlandbd.com/colorful-cn600-pro-256gb-m2-nvme-ssd                         |
-| ATLAS RAVEN H61 V3 Motherboard with DDR3, HDMI &amp; M.2 NVMe Slot | selltech   |   2470 |  2600 |   5.3 | https://www.selltech.com.bd/atlas-raven-h61-v3-motherboard-with-ddr3-hdmi-m-2-nvme-slot |
-| Kingston NV3 1TB M.2 PCIe Gen 4.0 NVMe SSD                         | startech   |  21800 | 22900 |   5   | https://www.startech.com.bd/kingston-nv3-1tb-nvme-ssd                                   |
-| MSI SPATIUM M571 DLP 2TB PCIe 5.0 NVMe M.2 SSD                     | pqs        |  62000 | 65000 |   4.8 | https://www.pqs.com.bd/msi-spatium-m571-dlp-2tb-pcie-50-nvme-m2-ssd                     |
-| MSI SPATIUM M470 PRO 500GB PCIe 4.0 NVMe M.2 SSD                   | pqs        |  13500 | 13899 |   3   | https://www.pqs.com.bd/msi-spatium-m470-pro-500gb-pcie-40-nvme-m2-ssd                   |
-| OCPC MFL-300 512GB Gen3 NVMe M.2 2280 SSD                          | pcbstore   |  11400 | 11500 |   0.9 | https://pcbstore.com.bd/product/ocpc-mfl-300-512gb-gen3-nvme-m-2-2280-ssd               |
-| Samsung 9100 Pro 1TB PCIe 5.0 M.2 NVMe SSD Black                   | techland   |  33999 | 34000 |   0   | https://www.techlandbd.com/samsung-9100-pro-ssd                                         |
+_none_
 
 ## Back in stock (sold-out prices are never compared)
 
-| name                                                          | retailer   |   cur | url                                                                  |
-|:--------------------------------------------------------------|:-----------|------:|:---------------------------------------------------------------------|
-| Lexar Professional NM1090 Pro 1TB M.2 2280 PCIe Gen5 NVMe SSD | ryans      | 36500 | https://www.ryans.com/lexar-professional-nm1090-pro-1tb-m.2-2280-ssd |
-| Netac NV3000 1TB M.2 2280 NVMe SSD                            | ultratech  | 18500 | https://www.ultratech.com.bd/netac-nv3000-1tb-m2-2280-nvme-ssd       |
-| MSI SPATIUM M560 1TB PCIe 5.0 NVMe M.2 SSD                    | pqs        | 31999 | https://www.pqs.com.bd/msi-spatium-m560-1tb-pcie-50-nvme-m2-ssd      |
+_none_
 
 Left out here, kept in shortlist.csv: rows under 60% of the model's in-stock median (suspicious_low), out-of-stock rows, and rows with too little hardware evidence (thin_evidence).
